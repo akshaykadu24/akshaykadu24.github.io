@@ -17,8 +17,7 @@ import {
   WrapItem,
   useColorMode,
 } from "@chakra-ui/react";
-import shop from "./Images/project/ssense.png";
-import nord from "./Images/project/nordstrom.png"
+import lifesync from "./Images/project/lifesync.png"
 import musicose from "./Images/project/musicose.png"
 import cvbuilder from "./Images/project/cvbuilder.png"
 import { FaGithub, FaEye, FaExternalLinkAlt, FaCheckCircle } from "react-icons/fa";
@@ -28,9 +27,26 @@ const ACCENT = "#e4002b";
 // Add a new project at the top of this list to show it first
 const projects = [
   {
+    title: "LifeSync",
+    image: lifesync,
+    badge: "Latest",
+    description:
+      "Full-stack personal and family money tracker. Type, speak or paste what happened, like \"petrol 500\" or a bank SMS, and LifeSync saves it in the right place: expenses, bills, EMIs, savings, recharges, insurance or money with people.",
+    highlights: [
+      "Smart Inbox reads plain messages and bank SMS, asks only for what is missing, with Undo",
+      "Voice typing in English, Hindi and Marathi through the browser's speech recognition",
+      "Works out EMIs, FD/RD/SIP interest and the money to keep ready each month, in a list or calendar view",
+      "Private calendar link for Google Calendar, iPhone and Outlook, plus optional free AI help (Groq)",
+      "JWT auth, admin dashboard, dark mode and a phone-friendly layout",
+    ],
+    tech: ["Next.js", "React", "Material UI", "Redux Toolkit", "Recharts", "Node.js", "Express.js", "MongoDB", "Zod", "JWT"],
+    github: "https://github.com/akshaykadu24/lifesync-frontend",
+    live: "https://lifesync-frontend-eta.vercel.app/",
+  },
+  {
     title: "CV Builder",
     image: cvbuilder,
-    badge: "Latest",
+    badge: "Featured",
     description:
       "Full-stack resume builder to create, customize and download professional resumes. Users can keep multiple resumes per account and see a live preview while they type.",
     highlights: [
@@ -59,29 +75,6 @@ const projects = [
     tech: ["React", "Redux", "Chakra UI", "Node.js", "Express.js", "MongoDB", "Mongoose", "JWT", "bcrypt"],
     github: "https://github.com/akshaykadu24/Musicose",
     live: "https://musicose.vercel.app/",
-  },
-  {
-    title: "NordStrom",
-    badge: "Mini Project",
-    minor: true,
-    image: nord,
-    description:
-      "This app is a E-commerce responcive website for fashion and lifestyle products with various filters.",
-    tech: ["HTML", "CSS", "JavaScript", "React", "Redux", "axios", "Chakra UI"],
-    github: "https://github.com/akshaykadu24/NordStrom-Clone",
-    demo: "https://drive.google.com/file/d/1GormeSrFOllUcHqCOpQp9hhOiR9p9SuB/view?usp=share_link",
-    live: "https://nord-strom.vercel.app/",
-  },
-  {
-    title: "SSENSE",
-    badge: "Mini Project",
-    minor: true,
-    image: shop,
-    description:
-      "This app is a Fashon-Wear app of Mens and Womens and we can buy the Products from this app to our selected location.",
-    tech: ["HTML", "CSS", "JavaScript", "React", "axios", "Chakra UI"],
-    github: "https://github.com/akshaykadu24/SSCENCE.git",
-    live: "https://project-sscence-mu.vercel.app/",
   },
 ];
 
