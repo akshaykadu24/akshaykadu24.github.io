@@ -20,6 +20,7 @@ concurrency:
 
 jobs:
   deploy:
+    name: ${{ github.event_name == 'pull_request' && 'Build check only (no deploy)' || 'Build and deploy to gh-pages' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
