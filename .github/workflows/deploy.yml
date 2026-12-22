@@ -41,9 +41,10 @@ jobs:
 
       - name: Publish build/ to gh-pages
         if: github.event_name != 'pull_request'
-        run: >
-          npx gh-pages -d build
-          -r "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          -u "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+        # The commit author comes from git config: gh-pages' -u option cannot parse "[bot]"
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          npx gh-pages -d build -r "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
