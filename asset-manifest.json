@@ -1,13 +1,12 @@
 {
   "files": {
     "main.css": "/static/css/main.f855e6bc.css",
-    "main.js": "/static/js/main.0e6a16f2.js",
-    "static/js/453.2b426ada.chunk.js": "/static/js/453.2b426ada.chunk.js",
+    "main.js": "/static/js/main.e8c91cc1.js",
+    "static/js/453.6faad889.chunk.js": "/static/js/453.6faad889.chunk.js",
     "static/media/musicose.png": "/static/media/musicose.c5bc4d79aa18ccc0ef33.png",
-    "static/media/ssense.png": "/static/media/ssense.f38ebc2de6de1bd56729.png",
-    "static/media/nordstrom.png": "/static/media/nordstrom.31a2e28a947eb5b3897e.png",
     "static/media/cvbuilder.png": "/static/media/cvbuilder.e18764545a4cab35a51b.png",
     "static/media/redux.png": "/static/media/redux.1b4bb5fceb01b19da59d.png",
+    "static/media/lifesync.png": "/static/media/lifesync.e84b01c4ebe48d1c4889.png",
     "static/media/vscode.png": "/static/media/vscode.e66400756ccbdbfc0b31.png",
     "static/media/dsa.png": "/static/media/dsa.22a7d084e53fa9addcf2.png",
     "static/media/chakraui.png": "/static/media/chakraui.15320604467d004df871.png",
@@ -29,11 +28,11 @@
     "static/media/bitbucket.svg": "/static/media/bitbucket.314fd9d8f7451efc79337b5d4f6f1298.svg",
     "static/media/vercel.svg": "/static/media/vercel.e939159f8dcd5cad534a93caf63b0b3c.svg",
     "main.f855e6bc.css.map": "/static/css/main.f855e6bc.css.map",
-    "main.0e6a16f2.js.map": "/static/js/main.0e6a16f2.js.map",
-    "453.2b426ada.chunk.js.map": "/static/js/453.2b426ada.chunk.js.map"
+    "main.e8c91cc1.js.map": "/static/js/main.e8c91cc1.js.map",
+    "453.6faad889.chunk.js.map": "/static/js/453.6faad889.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f855e6bc.css",
-    "static/js/main.0e6a16f2.js"
+    "static/js/main.e8c91cc1.js"
   ]
 }
