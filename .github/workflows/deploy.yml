@@ -1,0 +1,49 @@
+# Builds the portfolio and publishes it to the gh-pages branch on every push to master.
+# GitHub Pages serves the gh-pages branch, so the site updates by itself after a merge.
+# Pull requests into master only build, so a broken build shows up before the merge.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-pages-${{ github.ref }}
+  # Never stop a deploy halfway through pushing to gh-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: ${{ github.event_name == 'pull_request' && 'Build check only (no deploy)' || 'Build and deploy to gh-pages' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+        env:
+          # Create React App fails the build on ESLint warnings when CI=true
+          CI: false
+
+      - name: Publish build/ to gh-pages
+        if: github.event_name != 'pull_request'
+        run: >
+          npx gh-pages -d build
+          -r "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          -u "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
